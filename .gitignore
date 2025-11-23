@@ -1,0 +1,314 @@
+# ============================================================================
+# CIFAKE-based AI-vs-Real Detector - .gitignore
+# ============================================================================
+
+# ----------------------------------------------------------------------------
+# Environment & Virtual Environments
+# ----------------------------------------------------------------------------
+.env
+.env.local
+.env.*.local
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# ----------------------------------------------------------------------------
+# Python
+# ----------------------------------------------------------------------------
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ----------------------------------------------------------------------------
+# Data Files & Datasets
+# ----------------------------------------------------------------------------
+# CIFAKE dataset (large, should not be committed)
+CIFAKE/
+data/raw/CIFAKE/
+
+# Processed data files
+data/processed/*
+!data/processed/.gitkeep
+data/processed/embedding_cache/
+*.npy
+*.npz
+
+# Keep directory structure but ignore contents
+!data/processed/.gitkeep
+
+# ----------------------------------------------------------------------------
+# Model Artifacts
+# ----------------------------------------------------------------------------
+models/*
+!models/.gitkeep
+*.joblib
+*.pth
+*.pkl
+*.h5
+*.hdf5
+*.ckpt
+*.pb
+*.onnx
+*.tflite
+*.pt
+*.pth.tar
+
+# Model metadata
+models/*.json
+!models/.gitkeep
+
+# ----------------------------------------------------------------------------
+# Logs & Reports
+# ----------------------------------------------------------------------------
+logs/*
+!logs/.gitkeep
+*.log
+*.log.*
+logs/**/*.csv
+logs/**/*.json
+logs/**/*.png
+logs/**/*.jpg
+logs/**/*.pdf
+
+# Training outputs
+logs/training_metrics.csv
+logs/*_cv_results.csv
+logs/experiment_summary.json
+logs/robustness_reports/
+logs/reports/
+
+# Keep directory structure
+!logs/.gitkeep
+
+# ----------------------------------------------------------------------------
+# Evaluation & Visualization Outputs
+# ----------------------------------------------------------------------------
+# Generated plots and figures
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+!README.md
+!docs/**/*.png
+!docs/**/*.jpg
+
+# Confusion matrices, ROC curves, etc.
+**/confusion_matrix*.png
+**/roc_curve*.png
+**/pr_curve*.png
+**/*_metrics.json
+
+# ----------------------------------------------------------------------------
+# IDE & Editor Files
+# ----------------------------------------------------------------------------
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm / IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+*.swp
+*.swo
+.*.sw?
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ----------------------------------------------------------------------------
+# OS Files
+# ----------------------------------------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ----------------------------------------------------------------------------
+# Streamlit
+# ----------------------------------------------------------------------------
+.streamlit/
+streamlit_cache/
+
+# ----------------------------------------------------------------------------
+# Temporary & Backup Files
+# ----------------------------------------------------------------------------
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+*.save
+*.swp
+*~
+
+# ----------------------------------------------------------------------------
+# Machine Learning Specific
+# ----------------------------------------------------------------------------
+# TensorBoard
+runs/
+logs/
+tensorboard/
+
+# Weights & Biases
+wandb/
+
+# MLflow
+mlruns/
+
+# DVC
+.dvc/
+.dvcignore
+
+# ----------------------------------------------------------------------------
+# Project Specific
+# ----------------------------------------------------------------------------
+# Implementation directory (if used for temporary files)
+implementation/*.py
+implementation/*.ipynb
+!implementation/.gitkeep
+
+# Keep essential directory structure
+!.gitkeep
